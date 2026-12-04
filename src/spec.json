@@ -1,0 +1,431 @@
+{
+  "title": "Coordinamento del PIAO 2027–2029",
+  "description": "Cabina di regia interna per coordinare la raccolta dei dati, la redazione delle sezioni, le verifiche e l’assemblaggio del Piano integrato di attività e organizzazione del Comune immaginario di Valfiorita. Dati, ruoli e scadenze sono esempi di fantasia.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "preparazione",
+      "title": "Fase 0 · Preparazione",
+      "description": "Avvio del percorso, checklist dei documenti di partenza, consultazione e assegnazione delle attività. Il riepilogo evidenzia lo stato complessivo delle sezioni e le richieste di dati.",
+      "metrics": [
+        {
+          "label": "Avanzamento complessivo",
+          "value": "32%"
+        },
+        {
+          "label": "Sezioni in lavorazione",
+          "value": "4 su 8"
+        },
+        {
+          "label": "Richieste dati in ritardo",
+          "value": "3"
+        },
+        {
+          "label": "Documenti di partenza acquisiti",
+          "value": "6 su 9"
+        }
+      ],
+      "columns": [
+        "Attività",
+        "Responsabile",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Raccogliere DUP e bilancio di previsione",
+          "Area Finanziaria",
+          "12/01/2027",
+          "Ricevuti"
+        ],
+        [
+          "Acquisire Relazione sulla performance e report PIAO precedente",
+          "Area Amministrativa",
+          "14/01/2027",
+          "In raccolta dati"
+        ],
+        [
+          "Acquisire relazione annuale RPCT ed esiti delle misure",
+          "Nubi RPCT",
+          "16/01/2027",
+          "In ritardo"
+        ],
+        [
+          "Verificare mappatura dei processi esistente",
+          "Area Amministrativa",
+          "18/01/2027",
+          "In raccolta dati"
+        ],
+        [
+          "Raccogliere dotazione organica e cessazioni previste",
+          "Area Finanziaria",
+          "19/01/2027",
+          "In ritardo"
+        ],
+        [
+          "Acquisire piano della formazione e regolamento agile",
+          "Area Amministrativa",
+          "20/01/2027",
+          "Ricevuti"
+        ],
+        [
+          "Raccogliere esiti dei controlli interni",
+          "Nucleo Vela",
+          "22/01/2027",
+          "In ritardo"
+        ],
+        [
+          "Predisporre atto di avvio con calendario e ruoli",
+          "Segreteria Lumo",
+          "25/01/2027",
+          "Bozza"
+        ],
+        [
+          "Preparare avviso di consultazione degli stakeholder",
+          "Segreteria Lumo",
+          "27/01/2027",
+          "Da iniziare"
+        ]
+      ],
+      "form": [
+        "Attività",
+        "Responsabile",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "ruoli-richieste",
+      "title": "Chi fa cosa",
+      "description": "Matrice dei soggetti coinvolti e tracciamento delle richieste di dati. Le richieste registrano modulo, scadenza e stato di ricezione.",
+      "metrics": [
+        {
+          "label": "Soggetti coinvolti",
+          "value": "8"
+        },
+        {
+          "label": "Richieste inviate",
+          "value": "6"
+        },
+        {
+          "label": "Richieste ricevute",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Soggetto",
+        "Ruolo o attività",
+        "Scadenza",
+        "Stato richiesta"
+      ],
+      "rows": [
+        [
+          "Segreteria Lumo",
+          "Coordinamento generale e calendario",
+          "10/01/2027",
+          "Inviata"
+        ],
+        [
+          "Nubi RPCT",
+          "Sezione 2.3 e verifiche anticorruzione",
+          "16/01/2027",
+          "Sollecitata"
+        ],
+        [
+          "Area Amministrativa",
+          "Obiettivi, processi, rischi e formazione",
+          "18/01/2027",
+          "Ricevuta"
+        ],
+        [
+          "Area Finanziaria",
+          "Coerenza con DUP, bilancio e capacità assunzionale",
+          "19/01/2027",
+          "Inviata"
+        ],
+        [
+          "Giunta Vela",
+          "Indirizzi strategici e approvazione finale",
+          "05/03/2027",
+          "Inviata"
+        ],
+        [
+          "Nucleo Vela",
+          "Parere sul sistema di performance e validazione",
+          "20/02/2027",
+          "Ricevuta"
+        ],
+        [
+          "Revisore Aurora",
+          "Asseverazione del piano dei fabbisogni",
+          "24/02/2027",
+          "Inviata"
+        ],
+        [
+          "Consulta Nubi",
+          "Contributi dalla consultazione degli stakeholder",
+          "15/02/2027",
+          "Inviata"
+        ]
+      ],
+      "form": [
+        "Soggetto",
+        "Ruolo o attività",
+        "Scadenza",
+        "Stato richiesta"
+      ]
+    },
+    {
+      "id": "costruzione-sezioni",
+      "title": "Costruzione delle sezioni",
+      "description": "Avanzamento della redazione per sezione del PIAO. Ogni sezione prevede informazioni essenziali, bozza modificabile e checklist di verifica pertinente.",
+      "metrics": [
+        {
+          "label": "Sezioni verificate",
+          "value": "2"
+        },
+        {
+          "label": "Bozze aperte",
+          "value": "3"
+        },
+        {
+          "label": "Sezioni approvate",
+          "value": "0"
+        }
+      ],
+      "columns": [
+        "Sezione",
+        "Responsabile",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "1 · Scheda anagrafica dell’amministrazione",
+          "Segreteria Lumo",
+          "31/01/2027",
+          "Verificata"
+        ],
+        [
+          "2.1 · Valore pubblico",
+          "Area Amministrativa",
+          "07/02/2027",
+          "Bozza"
+        ],
+        [
+          "2.2 · Performance",
+          "Nucleo Vela",
+          "12/02/2027",
+          "In raccolta dati"
+        ],
+        [
+          "2.3 · Rischi corruttivi e trasparenza",
+          "Nubi RPCT",
+          "16/02/2027",
+          "In raccolta dati"
+        ],
+        [
+          "3.1 · Struttura organizzativa",
+          "Area Amministrativa",
+          "18/02/2027",
+          "Verificata"
+        ],
+        [
+          "3.2 · Organizzazione del lavoro agile",
+          "Area Amministrativa",
+          "20/02/2027",
+          "Da iniziare"
+        ],
+        [
+          "3.3 · Fabbisogni di personale e formazione",
+          "Area Finanziaria",
+          "24/02/2027",
+          "Bozza"
+        ],
+        [
+          "4 · Monitoraggio",
+          "Nucleo Vela",
+          "27/02/2027",
+          "Da iniziare"
+        ]
+      ],
+      "form": [
+        "Sezione",
+        "Responsabile",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "processi-obiettivi",
+      "title": "Processi e obiettivi",
+      "description": "Esempi di processi mappati, obiettivi di valore pubblico, indicatori e misure. Le verifiche della sezione anticorruzione possono registrare esito e nota.",
+      "metrics": [
+        {
+          "label": "Processi di prova",
+          "value": "12"
+        },
+        {
+          "label": "Obiettivi di valore pubblico",
+          "value": "2"
+        },
+        {
+          "label": "Misure da completare",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Elemento",
+        "Area",
+        "Responsabile",
+        "Esito verifica"
+      ],
+      "rows": [
+        [
+          "Gestione delle determinazioni",
+          "Area Amministrativa",
+          "Nubi RPCT",
+          "Da integrare"
+        ],
+        [
+          "Gestione delle concessioni",
+          "Area Tecnica",
+          "Nubi RPCT",
+          "Conforme"
+        ],
+        [
+          "Affidamenti sotto soglia",
+          "Area Tecnica",
+          "Nubi RPCT",
+          "Da integrare"
+        ],
+        [
+          "Liquidazione delle fatture",
+          "Area Finanziaria",
+          "Area Finanziaria",
+          "Conforme"
+        ],
+        [
+          "Reclutamento e progressioni",
+          "Area Amministrativa",
+          "Nubi RPCT",
+          "Da integrare"
+        ],
+        [
+          "Servizi digitali più accessibili",
+          "Area Amministrativa",
+          "Nucleo Vela",
+          "Conforme"
+        ],
+        [
+          "Tempi di pagamento ridotti",
+          "Area Finanziaria",
+          "Nucleo Vela",
+          "Conforme"
+        ],
+        [
+          "Assunzione di istruttore amministrativo",
+          "Area Amministrativa",
+          "Area Finanziaria",
+          "In raccolta dati"
+        ]
+      ],
+      "form": [
+        "Elemento",
+        "Area",
+        "Responsabile",
+        "Esito verifica"
+      ]
+    },
+    {
+      "id": "documento-finale",
+      "title": "Documento finale",
+      "description": "Assemblaggio delle sezioni, controllo delle verifiche, indice e allegati previsti. La pagina riepiloga il percorso verso l’adozione e la pubblicazione.",
+      "metrics": [
+        {
+          "label": "Sezioni assemblate",
+          "value": "4 su 8"
+        },
+        {
+          "label": "Verifiche registrate",
+          "value": "18"
+        },
+        {
+          "label": "Allegati raccolti",
+          "value": "6"
+        },
+        {
+          "label": "Adozione prevista",
+          "value": "Entro 30 giorni dall’approvazione del bilancio"
+        }
+      ],
+      "columns": [
+        "Elemento",
+        "Responsabile",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Indice automatico e struttura del documento",
+          "Segreteria Lumo",
+          "27/02/2027",
+          "In lavorazione"
+        ],
+        [
+          "Anteprima della sezione 1",
+          "Segreteria Lumo",
+          "27/02/2027",
+          "Pronta"
+        ],
+        [
+          "Anteprima della sezione 2",
+          "Nubi RPCT",
+          "01/03/2027",
+          "In lavorazione"
+        ],
+        [
+          "Anteprima della sezione 3",
+          "Area Amministrativa",
+          "02/03/2027",
+          "In lavorazione"
+        ],
+        [
+          "Anteprima della sezione 4",
+          "Nucleo Vela",
+          "03/03/2027",
+          "Da iniziare"
+        ],
+        [
+          "Riepilogo verifiche anticorruzione",
+          "Nubi RPCT",
+          "04/03/2027",
+          "In lavorazione"
+        ],
+        [
+          "Parere sul sistema di performance",
+          "Nucleo Vela",
+          "05/03/2027",
+          "Da acquisire"
+        ],
+        [
+          "Asseverazione del piano dei fabbisogni",
+          "Revisore Aurora",
+          "06/03/2027",
+          "Da acquisire"
+        ]
+      ],
+      "form": [
+        "Elemento",
+        "Responsabile",
+        "Scadenza",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "pratica",
+  "theme": {
+    "palette": "blu-istituzionale",
+    "fonts": "istituzionale"
+  }
+}
